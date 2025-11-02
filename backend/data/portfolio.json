@@ -1,0 +1,123 @@
+{
+  "personalInfo": {
+    "name": "Mawin Srichat",
+    "nickname": "Win",
+    "phone": "0649815354",
+    "email": "mawin.sct@gmail.com",
+    "location": "Bangkok, Thailand",
+    "github": "github.com/WinRafaelx",
+    "website": "winrafaelx.github.io/"
+  },
+  "technologies": {
+    "languages": ["C", "C++", "Python", "JavaScript", "Node.js", "TypeScript", "Golang", "SQL", "Bash"],
+    "frameworks": ["React", "Next.js", "Tailwind CSS", "Bootstrap", "Material UI", "Vite", "Django"],
+    "tools": ["Git", "Docker", "GitHub", "MongoDB"],
+    "note": "...and is always open to learning new things."
+  },
+  "education": [
+    {
+      "id": "edu-1",
+      "institution": "King Mongkut's University of Technology Thonburi, Thailand",
+      "degree": "B.Eng. Computer Engineering",
+      "startDate": "TH. 2022",
+      "endDate": "Present (Expected May 2026)",
+      "gpa": "3.59",
+      "courses": ["Basic Computer Programming", "Data Structure", "Algorithm", "Database Management", "Software Engineering"]
+    }
+  ],
+  "workExperience": [
+    {
+      "id": "exp-1",
+      "title": "Full-Stack Developer (part-time)",
+      "company": "SCB Tech Hub",
+      "startDate": "Oct 2024",
+      "endDate": "Present",
+      "description": [
+        "Developed internal modules for authentication, authorization, and user management within a banking environment.",
+        "Working in a secure, privacy-focused setup built for the strong standards of banking.",
+        "Communicate in the English language."
+      ]
+    },
+    {
+      "id": "exp-2",
+      "title": "Full-Stack Developer (intern)",
+      "company": "Looloo Technology",
+      "startDate": "Jun 2024",
+      "endDate": "Jul 2024",
+      "description": [
+        "Developed real-world projects, including a full-scale ERP website and a demo AI website using APIs from the ML team.",
+        "Collaborate with product managers, admins, designers, and QA to deliver client-focused solutions.",
+        "Engage in Agile methodologies, attending daily scrum meetings and sprint planning to improve workflow efficiency.",
+        "Participate in code reviews and contribute to best practices, enhancing code quality and team knowledge sharing with mentor and fellow interns."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "Fundflow",
+      "type": "Backend",
+      "technologies": ["Golang (Jwt, Gorm, Gin)", "PostgreSQL", "Mailjet", "Docker", "PgAdmin"],
+      "description": "Designed and implemented the backend architecture for this app, ensuring seamless alignment with the app's design. This included developing robust APIs for authentication, database operations, and email notifications.",
+      "link": ""
+    },
+    {
+      "id": "proj-2",
+      "name": "ArtPiece",
+      "type": "Fullstack",
+      "technologies": ["React", "Node.js", "MongoDB", "Hugging Face Inference API", "Cloudinary"],
+      "description": "Web generates an image from text using stabilityai/stable-diffusion-2-1 API, stores the image into Cloudinary, and then keeps the image URL in MongoDB for querying to show on the home page.",
+      "link": ""
+    },
+    {
+      "id": "proj-3",
+      "name": "GameAPI",
+      "type": "Backend",
+      "technologies": ["Golang (Jwt, Gorm, Fiber)", "Docker", "PostgreSQL", "PgAdmin"],
+      "description": "Developed a REST API for game data management by using GORM for PostgreSQL storage. Integrated JWT token authentication to ensure exclusive access for authorized members.",
+      "link": ""
+    },
+    {
+      "id": "proj-4",
+      "name": "AnimeBlog",
+      "type": "Frontend",
+      "technologies": ["React", "Material UI", "Firebase Database", "Firebase Auth", "Firebase Storage"],
+      "description": "Created a web blog about anime that users can register and log in to post and comment likes on Facebook by using Cloud platform to manage data and authentication.",
+      "link": ""
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-1",
+      "title": "Runner-up in Bootcathon 2024 by ExxonMobil",
+      "date": "2024",
+      "description": "Developed \"Exxon Support,\" a website for local garages featuring AI-powered customer query handling with Typhoon API, a reservation service for booking appointments, and an admin dashboard for managing schedules efficiently."
+    },
+    {
+      "id": "act-2",
+      "title": "1st BorntoDev Dev Init Frontend Camp",
+      "date": "2024",
+      "description": "Camp for developing skills to enter the IT & Dev industry. Learned from basic to advanced front-end development from creating many websites within the scope of tools that they have limited for each project in 3 months."
+    },
+    {
+      "id": "act-3",
+      "title": "Thailand Computer Olympiad Camp",
+      "date": "2021",
+      "description": "Camp for learning competitive programming and algorithms in C and C++. Learned about algorithms and data structure and how to use them to solve problems in programming contests."
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "title": "825/990 TOEIC part reading & listening",
+      "score": "825/990",
+      "date": "2021",
+      "description": "International standardized test of English language proficiency for non-native speakers. A score range of 800 or more is considered advanced proficiency."
+    }
+  ],
+  "interests": {
+    "gaming": ["MOBA", "Souls-like", "Strategy games"],
+    "sports": ["Badminton"],
+    "reading": ["History", "Psychology", "Philosophy", "Anime & Manga"]
+  }
+}
